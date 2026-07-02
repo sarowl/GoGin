@@ -1,0 +1,25 @@
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /videos                   --> main.main.func1 (4 handlers)
+[GIN-debug] POST   /videos                   --> main.main.func2 (4 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Environment variable PORT is undefined. Using port :8080 by default
+[GIN-debug] Listening and serving HTTP on :8080
+[Thu, 02 Jul 2026 16:53:43 +08] ::1 - POST "/videos 200 504.8µs "
+[Thu, 02 Jul 2026 16:53:49 +08] ::1 - GET "/videos 200 0s "
+[Thu, 02 Jul 2026 16:54:14 +08] ::1 - GET "/videos 200 0s "
+[Thu, 02 Jul 2026 17:01:26 +08] ::1 - GET "/videos 200 0s "
+[Thu, 02 Jul 2026 17:04:41 +08] ::1 - GET "/videos 200 0s "
+[Thu, 02 Jul 2026 17:16:05 +08] ::1 - GET "/videos 200 0s "
+[Thu, 02 Jul 2026 17:16:11 +08] ::1 - GET "/videos 200 0s "
+[Thu, 02 Jul 2026 17:17:07 +08] ::1 - GET "/videos 200 3.6433ms "
+[Thu, 02 Jul 2026 17:17:30 +08] ::1 - POST "/videos 200 0s "
+[Thu, 02 Jul 2026 17:18:16 +08] ::1 - POST "/videos 200 0s "
+[Thu, 02 Jul 2026 17:18:20 +08] ::1 - POST "/videos 200 0s "
+[Thu, 02 Jul 2026 17:18:24 +08] ::1 - POST "/videos 200 5.9061ms "
+[Thu, 02 Jul 2026 17:18:28 +08] ::1 - POST "/videos 200 3.6344ms "
+[Thu, 02 Jul 2026 17:18:30 +08] ::1 - POST "/videos 200 1.3799ms "
+[Thu, 02 Jul 2026 17:18:38 +08] ::1 - POST "/videos 200 3.0979ms "
